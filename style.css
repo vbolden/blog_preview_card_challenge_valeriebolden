@@ -70,6 +70,11 @@ img {
     width: auto;
 }
 
+h2:hover {
+    cursor: pointer;
+    color: hsl(47, 88%, 63%);
+}
+
 .attribution {
     margin-top: 20px;
     font-size: 11px;
