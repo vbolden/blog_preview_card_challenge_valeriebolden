@@ -11,10 +11,20 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    font-family: "figtree";
 }
 
 .container {
     height: max-content;
     width: auto;
     background-color: hsl(0, 0%, 100%);
+}
+
+.image {
+    width: 336px;
+    height: 201px;
+    background-image: url(images/illustration-article.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
 }
