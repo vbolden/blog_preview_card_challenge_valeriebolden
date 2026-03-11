@@ -36,6 +36,7 @@ This challenge really helped me get better at organizing my HTML with divs so th
 ### Useful resources
 
 - (https://www.w3schools.com/css/css3_flexbox.asp) - This helped me with positioning my flexbox
+- (https://www.w3schools.com/cssref/pr_background-image.php) - This article helped me position the qr code image as a background image for a div.
 
 
 
